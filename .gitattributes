@@ -1,0 +1,4 @@
+# 统一用 LF 换行，避免 Linux 容器里 .sh 脚本因 CRLF 报错
+* text=auto eol=lf
+*.sh text eol=lf
+*.db binary
